@@ -8,6 +8,10 @@ It covers models and APIs, tools and agents, research, creative workflows, and l
 
 [Subscribe on Substack](https://thatweekinai.substack.com) to receive the latest issue in your inbox.
 
+## Latest issue
+
+[This Week in AI #02](https://thatweekinai.substack.com/p/this-week-in-ai-02) · [Markdown archive](archive/2026/2026-11-09-issue-02.md)
+
 ## Suggest content
 
 Have something useful to share with AI readers?
