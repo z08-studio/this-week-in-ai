@@ -41,7 +41,7 @@ The file moves into `archive/2026/`. The filename date should match the actual p
 ## Assets
 
 - `assets/avatar.png`: the approved A1b refined blue folded A logo, copied from the fixed brand master.
-- `assets/banner.png`: the blue README masthead, matching the Obsidian banner's editorial style.
+- The [README masthead](../assets/banner.png) shows the blue folded A beside the title and Monday schedule in white on black. The [editable SVG](../assets/banner.svg) uses Helvetica Neue Bold.
 
 The publication is named **This Week in AI**; its subscription address remains `https://thatweekinai.substack.com/`.
 
